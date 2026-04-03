@@ -9,8 +9,11 @@
 </head>
 
 
-<body>
+<body style="background-color: lightgray;" >
     <header>
+
+        <!-- NAV SECTION -->
+
         <nav>
             <section id="Home">
                 <h1>Ahmed Zemmouche</h1>
@@ -27,6 +30,8 @@
         </nav>
     </header>
 
+    <!-- ABOUT SECTION -->
+
     <section id="About">
         <h2> About me </h2>
         <video width=" 500" controls>
@@ -38,18 +43,24 @@
             progress through my academic journey and Full Stack Bootcamp training.</p>
     </section>
 
+    <!-- WORK SECTION -->
+
     <section id="MyWork">
         <h2>My Work</h2>
         <p>As a Computer Science student, I have worked on academic and training projects to improve my web development
             skills. One of my projects is an online QCM exam website that calculates the user’s score automatically. <a
                 href="https://github.com/ahmed-kx">View on GitHub</a> <i class="fa-brands fa-github"></i></p>
-
-
     </section>
+
+    <!-- RESUME SECTION -->
+
     <section id="Resume">
         <h2>Resume</h2>
         <p>You can view or download my CV here. <a href="cv.pdf">Open Resume</a></p>
     </section>
+
+    <!-- CONTACT SECTION  -->
+
     <section id="Contact">
         <h2>Contact me </h2>
         <ul>
@@ -63,9 +74,22 @@
                 <p>GitHub : <a href="https://github.com/ahmed-kx">https://github.com/ahmed-kx</a> <i
                         class="fa-brands fa-github"></i></p>
             </li>
-
         </ul>
 
+        <!-- CONTACT FORM -->
+
+        <form>
+            <label>Name</label>
+            <input type="text" name="name" placeholder="Your name" required>
+
+            <label >Email</label>
+            <input type="email" name="email" placeholder="Your email" required>
+
+            <label>Message</label>
+            <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
     </section>
 
 
